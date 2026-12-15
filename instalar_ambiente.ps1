@@ -6,7 +6,7 @@
 # Autor: Felipe Rodrigues - FullTime Technology
 # ============================================================================
 param(
-    [string]$Repo = "feloper272812/fulltime-dev-env",
+    [string]$Repo = "feliper272812/fulltime-dev-env",
     [string]$Tag = "v1.0.0"
 )
 
