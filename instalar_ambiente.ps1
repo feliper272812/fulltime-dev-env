@@ -12,7 +12,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $BaseDir = if ($PSScriptRoot) { $PSScriptRoot } else { $PWD.Path }
-$BaseUrl = "https://github.com"
+$BaseUrl = "https://github.com/$Repo/releases/download/$Tag"
 
 $Pacotes = @(
     @{ Pasta = "nodejs";      Arquivo = "nodejs-win64.zip" },
