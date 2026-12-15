@@ -1,0 +1,5 @@
+*.zip
+nodejs/
+nginx/
+mysql/
+PortableGit/
