@@ -1,5 +1,3 @@
+dist/
 *.zip
-nodejs/
-nginx/
-mysql/
-PortableGit/
+*.tar.gz
