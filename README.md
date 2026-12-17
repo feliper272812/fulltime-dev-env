@@ -12,13 +12,8 @@
 1. **Instalação Automática:** Rodar `.\baixar_binarios.ps1` (ou acionar via `git pull` / `iniciar_ambiente.bat`) para baixar e extrair automaticamente os pacotes ausentes no host.
 2. **Nova Release:** Rodar `.\empacotar_releases.ps1` para gerar os `.zip` em `dist/` e anexá-los em **Lançamentos** no GitHub.
 
-## Documentação Centralizada no Hub (fulltime-core)
 
-Os documentos de arquitetura, segurança, operação e manuais compartilhados estão centralizados no repositório núcleo (**Hub**):
-
- | [DNS](https://github.com/feliper272812/fulltime-core/blob/main/Docs/DNS.md) | [Hosts Remotos](https://github.com/feliper272812/fulltime-core/blob/main/Docs/MANUAL-HOSTS-REMOTOS.md) | [Skills e MCPs](https://github.com/feliper272812/fulltime-core/blob/main/Docs/MANUAL-SKILLS-MCPS.md)
-
-## Documentação Técnica Centralizada (ulltime-core/Docs)
+## Documentação Técnica Centralizada (fulltime-core/Docs)
 
 - [01 — Arquitetura Core OOP e Hub-and-Spoke](https://github.comfeliper272812/fulltime-core/blob/main/Docs/01-ARQUITETURA-CORE-OOP.md)
 - [02 — Barramento Central de Eventos DOM (FTDomBus)](https://github.comfeliper272812/fulltime-core/blob/main/Docs/02-BARRAMENTO-DOM-FRONTEND.md)
